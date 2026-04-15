@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D 跑酷游戏</title>
+  </head>
+  <body>
+    <div id="app">
+      <!-- 计分板 -->
+      <div id="score-board">
+        <span>得分: </span>
+        <span id="score">0</span>
+      </div>
+      
+      <!-- 游戏状态遮罩层 -->
+      <div id="game-overlay">
+        <div id="start-screen" class="screen">
+          <h1>3D 跑酷游戏</h1>
+          <p>使用 W/A/S/D 移动，空格键跳跃</p>
+          <button id="start-btn">开始游戏</button>
+        </div>
+        
+        <div id="gameover-screen" class="screen hidden">
+          <h1>游戏结束</h1>
+          <p>最终得分: <span id="final-score">0</span></p>
+          <button id="restart-btn">重新开始</button>
+        </div>
+      </div>
+      
+      <!-- Three.js Canvas 容器 -->
+      <div id="canvas-container"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
